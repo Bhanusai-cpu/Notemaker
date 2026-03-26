@@ -1,0 +1,25 @@
+*{
+    padding:0;
+    margin:0;
+}
+.heading{
+    margin:50px;
+    color:yellow;
+    border:10px solid red;
+    padding:5px;
+    text-align: center;
+    background-color: green;
+}
+.signup{
+    margin-left: 40%;
+}
+.container{
+    border:5px dotted red;
+    display: flex;
+    flex-direction: column;
+    height: 250px;
+    width:500px;
+    gap:20px;
+    align-items: center;
+    justify-content: center;
+}
